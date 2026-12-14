@@ -1,21 +1,8 @@
 const tracks = [
-  { name: "Avant-Après", file: "audio/AAP 08.12 remix 4.mp3", duration: "4:13" },
-  { name: "Mito", file: "audio/Mito 08.12 test flute 3.mp3", duration: "5:20" },
-  { name: "QG", file: "audio/QG V1212.3.mp3", duration: "4:21" },
-  { name: "GRS", file: "audio/GRS v2.6.mp3", duration: "2:57" },
-  { name: "Comète", file: "audio/Comète v1.7.mp3", duration: "3:40" },
-  { name: "Débranchez-le", file: "audio/Débranchez le v2.8.mp3", duration: "3:58" },
-  { name: "Setpiste", file: "audio/setpiste 02.11.mp3", duration: "3:54" },
-  { name: "Cause toujours", file: "audio/cause toujours v11.mp3", duration: "3:46" },
-  { name: "Flamand rose", file: "audio/Flamand rose v2.3.mp3", duration: "3:16" },
-  { name: "Aie Aie Aie", file: "audio/Oct - AieAieAie 1.1.mp3", duration: "3:55" },
-  { name: "Les Rita - C'est comme ça", file: "audio/Les Rita - C'est comme ça.mp3", duration: "4:54" },
-  { name: "Moreno - Tout l'amour", file: "audio/MORENO - Toutt l'amour que j'ai pour toi 2.1.mp3", duration: "2:15" },
-  { name: "Tireuse only", file: "audio/Octavya - Tireuse only v1.1.mp3", duration: "3:40" },
-  { name: "Gen 90", file: "audio/Gen 90 v3.1.mp3", duration: "3:43" },
-  { name: "Chante", file: "audio/chante 3.3.mp3", duration: "3:41" },
-  { name: "En silence (sans voix)", file: "audio/En silence 4.1 sans voix.mp3", duration: "3:56" },
-  { name: "Toi et Moi (en attente audio)", file: "audio/gen 90 remix 2_ 20.11 - v3.mp3", duration: "4:08" },
+  { name: "Octavya - Bats-toi ", file: "audio/Octavya - Bats-toi (08.12 remix 4).mp3", duration: "4:13" },
+  { name: "Octavya - Mytho", file: "audio/Octavya - Mytho (v0812+test flute 3).mp3", duration: "5:20" },
+  { name: "Octavya - QG", file: "audio/Octavya - QG (v1212.3).mp3", duration: "4:21" },
+
 
 ];
 
