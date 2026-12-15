@@ -2,6 +2,7 @@ const tracks = [
   { name: "Octavya - Bats-toi ", file: "audio/AAP 08.12 remix 5.mp3", duration: "4:15" },
   { name: "Octavya - Mytho", file: "audio/Octavya - Mytho (v0812+test flute 3).mp3", duration: "5:20" },
   { name: "Octavya - QG", file: "audio/Octavya - QG (v1212.3).mp3", duration: "4:21" },
+  { name: "Octavya - Moreno - Tout l'amour (cover)", file: "audio/MORENO - Toutt l'amour que j'ai pour toi 2.1.mp3", duration: "2:15" },
 
 
 ];
